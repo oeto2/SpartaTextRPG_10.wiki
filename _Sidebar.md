@@ -2,7 +2,7 @@
 * Team
   * [WorkingLog](https://github.com/oeto2/SpartaTextRPG_10/wiki/Working-Log)
   * [Team Rule](https://github.com/oeto2/SpartaTextRPG_10/wiki/Team-Rule)
-* 기획
+* Design
   * [Requirements](https://github.com/oeto2/SpartaTextRPG_10/wiki/Requirements)
   * [DB Schema](https://github.com/oeto2/SpartaTextRPG_10/wiki/DB-schema)
   * [Flow Chart](https://github.com/oeto2/SpartaTextRPG_10/wiki/FlowChart)
