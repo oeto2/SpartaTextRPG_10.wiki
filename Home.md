@@ -1,6 +1,6 @@
 #  ***Logo***
 
-![](https://i.ibb.co/Mp8JKnW/logo192.png)
+![](https://file.notion.so/f/f/83c75a39-3aba-4ba4-a792-7aefe4b07895/9185fe94-1466-4e61-99e0-30648bf13e30/_cAvASG494OpzmrSq9oey79mCFChu6ov8H8ZA4vsE76qRhv-IQEAzLxcg2PrgGhzhlhFmuF7FkwfImBK1Br2R5l7sr37pwOqPRXZQRLIBVdFwmNBWo9j7m_CxAsf9P01czXn_efYuriH1mSmTa1GQg.webp?id=2fa2e806-9d35-4f10-9474-c54a684ed7ea&table=block&spaceId=83c75a39-3aba-4ba4-a792-7aefe4b07895&expirationTimestamp=1705464000000&signature=5ZbQDeOY9Uk81HuZB4mJDePI5bj3ofvXgCXKMjNOZu8&downloadName=_cAvASG494OpzmrSq9oey79mCFChu6ov8H8ZA4vsE76qRhv-IQEAzLxcg2PrgGhzhlhFmuF7FkwfImBK1Br2R5l7sr37pwOqPRXZQRLIBVdFwmNBWo9j7m_CxAsf9P01czXn_efYuriH1mSmTa1GQg.webp)
 
 # **SpartaTextRPG?**
 1. 던전에 도착한 캐릭터가 전투를 하는 게임을 텍스트로 구현합니다. (C# - Console App)
